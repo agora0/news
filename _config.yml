@@ -1,0 +1,27 @@
+# Site settings
+title: 零新聞
+description: >- # this means to ignore newlines until "baseurl:"
+  Read news on demand.
+baseurl: "/news" # the subpath of your site, e.g. /blog
+url: "https://agora0.github.io" # the hostname & protocol, e.g. http://example.com
+github_username: agorahub
+
+# Build settings
+timezone: Asia/Singapore
+theme: minima
+paginate: 50
+feed:
+  posts_limit: 100
+plugins:
+  - jekyll-feed
+  - jekyll-paginate
+
+# Items in `exclude:` can be processed if in `include:` list.
+# exclude:
+#   - .sass-cache/
+#   - .jekyll-cache/
+#   - gemfiles/
+#   - Gemfile
+#   - Gemfile.lock
+#   - node_modules/
+#   - vendor/
