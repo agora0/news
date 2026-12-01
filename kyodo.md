@@ -1,5 +1,5 @@
 ---
-title: 共同社
+title: 🅚🅨🅞ⒹⓄ
 layout: page
 permalink: /kyodo/
 ---
