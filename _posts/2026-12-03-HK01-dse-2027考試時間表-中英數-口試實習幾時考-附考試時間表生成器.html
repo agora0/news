@@ -1,0 +1,615 @@
+---
+layout: post
+title: DSE 2027考試時間表｜中英數/口試實習幾時考?附考試時間表生成器
+date: 2026-12-03 09:35:48.000000000 +00:00
+link: https://hk01.com/sns/article/808134
+categories: hk01
+---
+
+<img src="https://cdn.hk01.com/di/media/images/dw/20220826/639812639433691136843125.jpeg/NcTw3JC7UT9dcuk-uqdBekRK5yXJXnp_uybNJbsmzSU" referrerpolicy="no-referrer"><blockquote><p>DSE 2027（中學文憑試2027）的考試時間表（Examination Timetable）的修訂版已經公布，代表考試日期及時間已經作實！考生們可以根據以下時間表備戰中學文憑試！想知道幾時開考各個科目？口試及實習試又幾時開考？「01教育」已經根據香港考評局（HKEAA）的官方公布資料整理好相關資訊，與你一起迎戰DSE！</p></blockquote>
+
+
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>「01教育」個人化 DSE 2027 時間表工具</title>
+  <!--
+    ============================================================
+    2027 DSE 客製化考試時間表（修訂版） — 嵌入說明
+    ============================================================
+
+    【iframe 嵌入範例】
+    <iframe
+      src="https://your-cdn.com/2027-dse-timetable.html"
+      width="100%"
+      "900"
+      frameborder="0"
+      style="border:none;max-width:720px;"
+      title="2027 DSE 客製化考試時間表">
+    </iframe>
+
+    【品牌替換】
+    修改下方 <script> 中的 CONFIG 物件：
+      - brandName   : 媒體名稱（用於 Logo alt 文字，可選）
+      - logoSrc     : Logo 圖片（已內嵌 base64，無需外部連結）
+      - primaryColor: 主色 hex
+      - accentColor : 強調色 hex
+      - footerText  : footer 附加文字
+
+    【資料來源】
+    香港考評局 2027 DSE 考試時間表（修訂版）（2027_dse_timetable.pdf）
+    ============================================================
+  -->
+  <style>
+    :root {
+      --primary: #1a56db;
+      --accent: #e02424;
+      --bg: #ffffff;
+      --card: #ffffff;
+      --text: #111827;
+      --muted: #6b7280;
+      --border: #e5e7eb;
+      --pending: #9ca3af;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: "Microsoft JhengHei", "PingFang TC", "Noto Sans TC", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.5;
+      padding: 12px;
+      -webkit-text-size-adjust: 100%;
+    }
+
+    .app {
+      max-width: 720px;
+      margin: 0 auto;
+    }
+
+    .app-header {
+      margin-bottom: 20px;
+      text-align: left;
+    }
+
+    .app-brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .brand-logo {
+      height: 44px;
+      width: auto;
+      max-width: 120px;
+      object-fit: contain;
+      flex-shrink: 0;
+      display: none;
+    }
+
+    .brand-logo.visible {
+      display: block;
+    }
+
+    .app-header-text h1 {
+      font-size: 1.35rem;
+      color: var(--primary);
+      margin-bottom: 6px;
+      line-height: 1.3;
+    }
+
+    .app-header-text p {
+      font-size: 0.875rem;
+      color: var(--muted);
+      line-height: 1.4;
+    }
+
+    .panel {
+      background: var(--card);
+      border-radius: 12px;
+      padding: 16px;
+      margin-bottom: 12px;
+      box-shadow: 0 1px 3px rgba(0,0,0,0.08);
+    }
+
+    .panel-title {
+      font-size: 1rem;
+      font-weight: 700;
+      margin-bottom: 10px;
+      padding-bottom: 8px;
+      border-bottom: 2px solid var(--primary);
+      color: var(--text);
+    }
+
+    .group-label {
+      font-size: 0.8rem;
+      font-weight: 600;
+      color: var(--primary);
+      margin: 14px 0 8px;
+      text-transform: none;
+    }
+
+    .group-label:first-of-type { margin-top: 0; }
+
+    .checkbox-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 8px;
+    }
+
+    .checkbox-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 8px;
+      padding: 10px 8px;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      cursor: pointer;
+      transition: background 0.15s, border-color 0.15s;
+      font-size: 0.8125rem;
+      min-width: 0;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    .checkbox-item:hover {
+      background: #eff6ff;
+      border-color: var(--primary);
+    }
+
+    .checkbox-item input {
+      accent-color: var(--primary);
+      width: 18px;
+      height: 18px;
+      flex-shrink: 0;
+      margin-top: 2px;
+    }
+
+    .checkbox-item.pending-label {
+      border-style: dashed;
+    }
+
+    .checkbox-item .subject-text {
+      line-height: 1.35;
+      min-width: 0;
+      flex: 1;
+    }
+
+    .name-zh {
+      display: block;
+      word-break: keep-all;
+      overflow-wrap: anywhere;
+    }
+
+    .name-en {
+      display: block;
+      font-size: 0.6875rem;
+      color: var(--muted);
+      margin-top: 2px;
+      word-break: break-word;
+      overflow-wrap: anywhere;
+      line-height: 1.3;
+    }
+
+    #subject-panel .panel-title {
+      font-size: 1.25rem;
+    }
+
+    #subject-panel .group-label {
+      font-size: 1rem;
+    }
+
+    #subject-panel .checkbox-item {
+      font-size: 1.015625rem;
+    }
+
+    #subject-panel .name-en {
+      font-size: 0.859375rem;
+    }
+
+    #subject-panel .btn-row .btn {
+      font-size: 1.09375rem;
+    }
+
+    .row-subject-en {
+      display: block;
+      font-size: 0.68rem;
+      color: var(--muted);
+      font-weight: 400;
+      margin-top: 1px;
+      line-height: 1.25;
+    }
+
+    .row-subject-zh {
+      line-height: 1.3;
+    }
+
+    .btn-row {
+      display: flex;
+      gap: 10px;
+      margin-top: 14px;
+      flex-wrap: wrap;
+    }
+
+    .btn {
+      padding: 8px 16px;
+      border-radius: 8px;
+      border: none;
+      font-size: 0.875rem;
+      cursor: pointer;
+      font-family: inherit;
+      transition: opacity 0.15s;
+    }
+
+    .btn:hover { opacity: 0.88; }
+    .btn:disabled { opacity: 0.5; cursor: not-allowed; }
+
+    .btn-secondary {
+      background: #e5e7eb;
+      color: var(--text);
+    }
+
+    .btn-primary {
+      background: var(--primary);
+      color: #fff;
+      font-weight: 600;
+      padding: 12px 24px;
+      font-size: 1rem;
+      width: 100%;
+      margin-top: 4px;
+    }
+
+    .preview-wrapper {
+      margin-bottom: 16px;
+    }
+
+    #timetable-export {
+      width: 100%;
+      max-width: 720px;
+      background: #fff;
+      border-radius: 8px;
+      overflow: hidden;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+      margin: 0 auto;
+    }
+
+    .export-header {
+      background: #fff;
+      color: var(--primary);
+      padding: 10px 14px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .export-logo-wrap {
+      flex-shrink: 0;
+      background: transparent;
+      border-radius: 0;
+      padding: 0;
+      display: none;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .export-logo-wrap.visible {
+      display: flex;
+    }
+
+    .export-header .brand-logo {
+      height: 48px;
+      max-width: 132px;
+      display: block;
+    }
+
+    .export-header-text h2 {
+      font-size: 1.575rem;
+      font-weight: 700;
+      line-height: 1.25;
+      color: var(--primary);
+    }
+
+    .export-header-text p {
+      font-size: 1.44rem;
+      opacity: 0.85;
+      margin-top: 1px;
+      line-height: 1.25;
+    }
+
+    .export-body {
+      padding: 6px 14px 2px;
+    }
+
+    .export-empty {
+      text-align: center;
+      padding: 24px 12px;
+      color: var(--muted);
+      font-size: 1.3125rem;
+    }
+
+    .timetable-row {
+      display: grid;
+      grid-template-columns: minmax(0, 0.85fr) minmax(0, 1fr);
+      gap: 4px;
+      padding: 5px 0;
+      border-bottom: 1px solid var(--border);
+      font-size: 1.125rem;
+      line-height: 1.3;
+      align-items: start;
+    }
+
+    .timetable-row:last-child { border-bottom: none; }
+
+    .timetable-row.header-row {
+      font-weight: 700;
+      color: var(--primary);
+      border-bottom: 2px solid var(--primary);
+      padding-bottom: 4px;
+      font-size: 1.08rem;
+    }
+
+    .row-date { font-weight: 600; word-break: break-word; }
+
+    .row-subject { font-weight: 500; word-break: break-word; }
+
+    .export-footer {
+      padding: 8px 14px 10px;
+      border-top: 1px solid var(--border);
+      font-size: 0.975rem;
+      color: var(--muted);
+      line-height: 1.35;
+    }
+
+    .export-footer strong {
+      color: var(--text);
+      display: block;
+      margin-bottom: 2px;
+      font-size: 1.05rem;
+    }
+
+    .screenshot-hint {
+      margin-top: 12px;
+      padding: 10px 12px;
+      background: #eff6ff;
+      border: 1px solid #bfdbfe;
+      border-radius: 8px;
+      font-size: 0.875rem;
+      color: var(--text);
+      line-height: 1.5;
+      text-align: center;
+    }
+
+    .lang-toggle {
+      display: flex;
+      gap: 8px;
+      margin-bottom: 12px;
+    }
+
+    .lang-btn {
+      flex: 1;
+      padding: 8px 14px;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      background: #fff;
+      color: var(--text);
+      font-size: 0.875rem;
+      cursor: pointer;
+      font-family: inherit;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    .lang-btn.active {
+      background: var(--primary);
+      color: #fff;
+      border-color: var(--primary);
+      font-weight: 600;
+    }
+
+    .lang-btn:hover:not(.active) {
+      border-color: var(--primary);
+    }
+
+    #timetable-export.lang-en .row-subject-en {
+      display: none;
+    }
+
+    @media (min-width: 560px) {
+      body {
+        padding: 16px;
+      }
+
+      .panel {
+        padding: 20px;
+        margin-bottom: 16px;
+      }
+
+      .checkbox-grid {
+        grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+      }
+
+      #subject-panel .checkbox-item {
+        font-size: 1.09375rem;
+        padding: 8px 10px;
+      }
+
+      #subject-panel .name-en {
+        font-size: 0.9375rem;
+      }
+    }
+
+    @media (max-width: 480px) {
+      .app-header {
+        margin-bottom: 16px;
+      }
+
+      .app-brand {
+        gap: 10px;
+      }
+
+      .brand-logo {
+        height: 38px;
+        max-width: 100px;
+      }
+
+      .app-header-text h1 {
+        font-size: 1.1rem;
+      }
+
+      .app-header-text p {
+        font-size: 0.8125rem;
+      }
+
+      .panel {
+        padding: 14px 12px;
+        border-radius: 10px;
+      }
+
+      .panel-title {
+        font-size: 0.9375rem;
+      }
+
+      #subject-panel .panel-title {
+        font-size: 1.171875rem;
+      }
+
+      .group-label {
+        font-size: 0.75rem;
+        margin: 12px 0 6px;
+      }
+
+      #subject-panel .group-label {
+        font-size: 0.9375rem;
+      }
+
+      .checkbox-grid {
+        gap: 6px;
+      }
+
+      .checkbox-item {
+        padding: 9px 7px;
+        font-size: 0.78125rem;
+      }
+
+      #subject-panel .checkbox-item {
+        font-size: 0.9765625rem;
+      }
+
+      .checkbox-item input {
+        width: 17px;
+        height: 17px;
+      }
+
+      .name-en {
+        font-size: 0.625rem;
+      }
+
+      #subject-panel .name-en {
+        font-size: 0.78125rem;
+      }
+
+      .btn-row {
+        gap: 8px;
+      }
+
+      .btn-row .btn {
+        flex: 1;
+      }
+
+      .export-header {
+        padding: 8px 10px;
+      }
+
+      .export-header-text h2 {
+        font-size: 1.38rem;
+      }
+
+      .export-body {
+        padding: 4px 10px 2px;
+      }
+
+      .export-footer {
+        padding: 6px 10px 8px;
+        font-size: 0.93rem;
+      }
+
+      .timetable-row {
+        font-size: 1.05rem;
+        gap: 3px;
+        padding: 4px 0;
+      }
+
+      .timetable-row.header-row {
+        font-size: 1.02rem;
+        padding-bottom: 3px;
+      }
+
+      .row-subject-en {
+        font-size: 0.93rem;
+      }
+    }
+
+    @media (max-width: 340px) {
+      body {
+        padding: 8px;
+      }
+
+      .checkbox-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+
+
+  <div class="app">
+    <header class="app-header">
+      <div class="app-brand">
+        <img class="brand-logo" id="app-logo" alt="01教育" referrerpolicy="no-referrer">
+        <div class="app-header-text">
+          <h1>「01教育」個人化 DSE 2027 時間表工具</h1>
+          <p id="app-subtitle">剔選你的選修科，然後截圖儲存下方時間表預覽！</p>
+        </div>
+      </div>
+    </header>
+
+    <section class="panel" id="subject-panel">
+      <h2 class="panel-title">選擇科目</h2>
+      <div id="checkbox-container"></div>
+      <div class="btn-row">
+        <button type="button" class="btn btn-secondary" id="btn-select-all">全選</button>
+        <button type="button" class="btn btn-secondary" id="btn-clear-all">清除</button>
+      </div>
+    </section>
+
+    <section class="panel">
+      <h2 class="panel-title">時間表預覽</h2>
+      <div class="lang-toggle">
+        <button type="button" class="lang-btn active" data-lang="zh">中文版</button>
+        <button type="button" class="lang-btn" data-lang="en">English</button>
+      </div>
+      <div class="preview-wrapper">
+        <div id="timetable-export">
+          <div class="export-header">
+            <div class="export-logo-wrap" id="export-logo-wrap">
+              <img class="brand-logo" id="export-logo" alt="01教育" referrerpolicy="no-referrer">
+            </div>
+            <div class="export-header-text">
+              <h2 id="export-title">我的 2027 DSE 考試時間表</h2>
+            </div>
+          </div>
+          <div class="export-body" id="export-body">
+            <div class="export-empty">請先勾選科目</div>
+          </div>
+          <div class="export-footer">
+            <span id="export-disclaimer"></span>
+          </div>
+        </div>
+      </div>
+      <p class="screenshot-hint" id="screenshot-hint"></p>
+    </section>
+  </div>
+
+  
+
+<p><a href="https://jupas.hk01.com/"><b>立即使用「『01教育』JUPAS搜尋器」，根據成績尋找合適學科！</b></a></p><h3>DSE 2027 時間表是什麼？各科筆試何時進行？</h3><p>4月6日（二）：視覺藝術 （一）及（二）｜Visual Arts 1,2</p><p>4月7日（三）：科技與生活（一）及（二）｜Technology &amp; Living 1,2</p><p>4月8日（四）：中國語文（一）及（二）｜Chinese Language 1,2</p><p>4月9日（五）：英國語文（一）及（二）｜English Language 1,2</p><p>4月10日（六）：英國語文（三）（聆聽及綜合能力考核）｜English Language 3 (Listening and Integrated Skills)</p><p>4月12日（一）：數學必修部分（一）及（二）｜Mathematics Compulsory Part 1,2</p><p>4月13日（二）：公民與社會發展｜Citizenship and Social Development（CSD）</p><p>4月14日（三）：健康管理與社會關懷（一）及（二）｜Health Management &amp; Social Care 1,2</p><p>4月15日（四）：化學（一）及（二）｜Chemistry 1,2</p><p>4月16日（五）：地理（一）及（二）｜Geography 1,2</p><p>4月17日（六）：資訊及通訊科技（一）及（二）｜Information &amp; Communication Technology（ICT）1,2</p><p>4月19日（一）：生物（一）及（二）｜Biology 1,2</p><p>4月20日（二）：設計與應用科技（一）及（二）／英語文學（一）及（二）｜Design &amp; Applied Technology 1,2／Literature in English 1,2</p><p>4月21日（三）：物理（一）及（二）｜Physics 1,2</p><p>4月22日（四）：經濟（一）及（二）｜Economics 1,2</p><p>4月23日（五）：數學延伸部分單元（一）及（二） ｜Mathematics Extended Part Modules 1,2 （Ｍ1, M2）</p><p>4月24日（六）：中國歷史（一）及（二）｜Chinese History 1,2</p><p>4月26日（一）：企業、會計與財務概論（一）及（二）｜Business, Accounting &amp; Financial Studies（BAFS）1,2</p><p>4月27日（二）：歷史（一）及（二）｜History 1,2</p><p>4月28日（三）：旅遊與款待（一）及（二）｜Tourism &amp; Hospitality Studies 1,2</p><p>4月29日（四）：中國文學（一）及（二）｜Chinese Literature 1,2</p><p>4月30日（五）：倫理與宗教（一）及（二）｜Ethics &amp; Religious Studies 1,2</p><p>5月3日（一）：體育（一）及（二）／音樂 1A 及 1B｜Physical Education 1,2／Music 1A &amp; 1B</p><p>5月4日（二）後備｜Reserve</p><p>* 上述試卷如沒有註明，均於上午時段舉行考試</p><p><a href="https://jupas.hk01.com/"><b>立即使用「『01教育』JUPAS搜尋器」，根據範疇尋找心儀學科！</b></a></p><figure><figcaption>DSE 2027時間表已經公布。（梁鵬威攝／資料圖片）</figcaption><img src="https://cdn.hk01.com/di/media/images/dw/20260409/1118910475204169728987013.jpeg/LFsrsmYecmiYIFdpJZ_xzyuA3M1p8Xe-pEhziKRIc4g" alt="DSE 2027時間表已經公布。（梁鵬威攝／資料圖片）" "854" width="1280" referrerpolicy="no-referrer"></figure><h3>DSE 2027 英文科口試幾時考？</h3><p>英國語文（口試）
+一般試場：2027年3月9日至18日（星期一至星期五）
+特別試場（特殊需要考生）：2027年3月20日</p><h3>DSE 2027 體育科及音樂科實習幾時考？</h3><p>體育科：2027年2月下旬至3月下旬
+音樂科：2027年3月上旬至3月中旬</p><h3>DSE 2027 何時放榜？</h3><p>放榜日期暫定為2027年7月14日</p><h3>DSE 2027 考試時間有什麼常見問題？</h3><section><p>DSE 2027 中國語文科幾時開考？</p><p>中國語文科的卷一及卷二將於4月8日開考，其他科目的考試日期可以<a href="https://hk01.com/DSE%E5%B0%88%E5%8D%80/808134/dse-2027%E8%80%83%E8%A9%A6%E6%99%82%E9%96%93%E8%A1%A8-%E4%B8%AD%E8%8B%B1%E6%95%B8-%E5%8F%A3%E8%A9%A6%E5%AF%A6%E7%BF%92%E5%B9%BE%E6%99%82%E8%80%83-%E9%99%84%E8%80%83%E8%A9%A6%E6%99%82%E9%96%93%E8%A1%A8%E7%94%9F%E6%88%90%E5%99%A8">參閱此文章</a>。</p></section><section><p>DSE 2027 英國語文科幾時開考？</p><p>英國語文科的卷一及卷二將於4月9日開考，其他科目的考試日期可以<a href="https://hk01.com/DSE%E5%B0%88%E5%8D%80/808134/dse-2027%E8%80%83%E8%A9%A6%E6%99%82%E9%96%93%E8%A1%A8-%E4%B8%AD%E8%8B%B1%E6%95%B8-%E5%8F%A3%E8%A9%A6%E5%AF%A6%E7%BF%92%E5%B9%BE%E6%99%82%E8%80%83-%E9%99%84%E8%80%83%E8%A9%A6%E6%99%82%E9%96%93%E8%A1%A8%E7%94%9F%E6%88%90%E5%99%A8">參閱此文章</a>。</p></section><section><p>DSE 2027 數學科幾時開考？</p><p>數學必修部分（一）及（二）將於4月12日開考，其他科目的考試日期可以<a href="https://hk01.com/DSE%E5%B0%88%E5%8D%80/808134/dse-2027%E8%80%83%E8%A9%A6%E6%99%82%E9%96%93%E8%A1%A8-%E4%B8%AD%E8%8B%B1%E6%95%B8-%E5%8F%A3%E8%A9%A6%E5%AF%A6%E7%BF%92%E5%B9%BE%E6%99%82%E8%80%83-%E9%99%84%E8%80%83%E8%A9%A6%E6%99%82%E9%96%93%E8%A1%A8%E7%94%9F%E6%88%90%E5%99%A8">參閱此文章</a>。</p></section><div class="infogram-embed" data-id="6a8d1042-18d4-4aa4-895a-a65730e40c48" data-type="interactive" data-title="HK01我的行動承諾加強版"></div><div class="infogram-embed" data-id="63a28453-77a2-4835-b3c4-1c3adba9c426" data-type="interactive" data-title="中華文化體驗"></div>
