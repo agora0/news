@@ -1,0 +1,121 @@
+---
+layout: post
+title: Android用家注意：新型木馬「TZRat」偷播螢幕 竊取網銀及驗證碼
+date: 2026-12-04 16:05:21.000000000 +00:00
+link: https://hk01.com/sns/article/60417870
+categories: hk01
+---
+
+<img src="https://cdn.hk01.com/di/media/images/dw/20261203/1205212078567067648904536.png/OOgpf8YDcRmf1FSGEi_WXCj-1rpS8NqnAXj_-QF4__k" referrerpolicy="no-referrer"><blockquote><p>Android用家注意：新型木馬「TZRat」偷播螢幕！竊取網銀及驗證碼 | 日常使用Android手機時，若突然彈出「Chrome需要更新」的提示，或螢幕無故變黑、顯示「系統更新中」，切勿掉以輕心以為只是機件故障或正常升級。近日資安公司ESET揭發一款名為TZRat（疑為「天澤遠控」簡稱）的新型Android遠端存取木馬，其最危險之處在於能夠結合系統合法工具暗渡陳倉，在完全不彈出授權視窗、狀態列亦無任何錄影紅點或圖示的情況下，將受害者的手機螢幕畫面即時傳輸直播予駭客。</p></blockquote><div class="infogram-embed" data-id="9386bdd6-78cf-47e8-bf9f-073e3a5e6086" data-type="interactive" data-title="CH_遊戲動漫"></div><figure><figcaption>新型木馬「TZRat」偷播螢幕，竊取網銀及驗證碼。</figcaption><img src="https://cdn.hk01.com/di/media/images/dw/20261203/1205211882789539840348206.png/35tZ4fTvSymmNdKG6ZqaNiWYC83e0QWcliwK5pYsCuY" alt="新型木馬「TZRat」偷播螢幕，竊取網銀及驗證碼。" "1512" width="2688" referrerpolicy="no-referrer"></figure><h2>偽裝Chrome誘騙授權　黑畫面掩護自動提權</h2><p>與傳統依賴系統零日漏洞入侵的病毒不同，TZRat專攻使用者的防範疏忽與Android系統的正常機制。駭客將木馬偽裝成Google Chrome瀏覽器，透過釣魚網站、外部側載（Sideloading）或不明連結誘騙用家下載安裝外部APK檔案。</p><figure><figcaption>TZRat啟動後，會顯示一個請求，要求使用者啟用輔助使用服務（如圖），啟用輔助功能後，惡意軟體即可在受感染的裝置上執行點擊操作並讀取文字。（ESET）</figcaption><img src="https://cdn.hk01.com/di/media/images/dw/20261203/1205209773482446848254089.png/GJvfo1a8wjSA-BkPd9zoB8O59My2JFZBj62kso-tpLI" alt="TZRat啟動後，會顯示一個請求，要求使用者啟用輔助使用服務（如圖），啟用輔助功能後，惡意軟體即可在受感染的裝置上執行點擊操作並讀取文字。（ESET）" "754" width="443" referrerpolicy="no-referrer"></figure><p>一旦受害者安裝並啟動應用程式，木馬便會以各種藉口誘騙用家開啟「無障礙服務（Accessibility Services）」權限。只要用家點擊「允許」，木馬隨即會在螢幕上覆蓋一層「假系統更新」、「假Chrome載入畫面」，甚至直接顯示全黑畫面並偽裝成「電量極低」警告。就在用家以為手機無反應、將其放置一旁等待「更新」的短短數十秒內，木馬已在背景自動模擬點擊「版本編號」七次以開啟「開發人員選項」，繼而自動啟用「無線偵錯（Wireless Debugging）」並完成本地ADB配對，神不知鬼不覺地奪取高權限控制。</p><figure><figcaption>TZRat會顯示一個模擬Chrome載入介面的疊加影像（如圖所示）。（ESET）</figcaption><img src="https://cdn.hk01.com/di/media/images/dw/20261203/1205210282071166976812365.png/G4nfNMqA0WUQbXomoHtiXg5PPB7FbcJ310Mi29dDIts" alt="TZRat會顯示一個模擬Chrome載入介面的疊加影像（如圖所示）。（ESET）" "383" width="442" referrerpolicy="no-referrer"></figure><h2>借用開源工具「隱形直播」 解鎖密碼一覽無遺</h2><p>取得ADB權限後，TZRat會在手機本地解壓開源螢幕鏡像工具scrcpy。由於該工具是經由開發人員偵錯通道運作，完全繞過了Android原生螢幕錄製的安全限制——換言之，系統既不會詢問用家「是否允許錄製螢幕」，頂部狀態列亦不會出現任何錄影提示圖示，真正做到「零痕跡直播」。</p><figure><figcaption>借用開源工具「隱形直播」。</figcaption><img src="https://cdn.hk01.com/di/media/images/dw/20261203/1205214319743078400201475.png/lWzmaqk19Zv0j-SJ0eBHo6QEtmJ9bbpwYaVKsWGlSrE" alt="借用開源工具「隱形直播」。" "1512" width="2688" referrerpolicy="no-referrer"></figure><p>在駭客的監控畫面中，受害者登入網上銀行、瀏覽WhatsApp對話，甚至接收短訊雙重驗證碼（OTP）的過程均無所遁形。更甚者，該木馬內建針對高達38種語言的鍵盤側錄及系統介面導航功能，連解鎖手機的圖形密碼（Pattern）及數字PIN碼亦能一併竊取。此外，它更支援超過100項遠端指令，隨時可遙距模擬點擊滑動、偷偷開啟前後鏡頭拍照，甚至啟動麥克風進行環境錄音。</p><figure><figcaption>解鎖密碼一覽無遺。</figcaption><img src="https://cdn.hk01.com/di/media/images/dw/20261203/1205214917976657920376108.png/N605yrUJVVq4aIPeMX_w_Loe8jeDQUGr0_ooP9P6KD8" alt="解鎖密碼一覽無遺。" "1512" width="2688" referrerpolicy="no-referrer"></figure><h2>內置防移除機制　中招後難以自行卸載</h2><p>ESET研究人員指出，TZRat早於2026年9月22日首次被捕獲，並於9月底至10月初在羅馬尼亞及阿聯酋一帶出現感染活動，暫未見在香港大規模爆發。然而，研究團隊在木馬程式碼及後台管理介面中發現大量簡體中文字眼，推測幕後為以中文為母語、以求財為目的的犯罪集團。</p><p>一旦不幸感染，一般用家欲自行移除該應用程式亦相當困難。因為TZRat奪權後會同時啟用「裝置管理員」權限，每當受害者嘗試進入系統「設定」將其解除安裝時，木馬便會自動模擬點擊「返回」或「取消」按鈕阻撓刪除，令用家束手無策。</p><figure><figcaption>ESET揭示了操作員的管理面板。（ESET）</figcaption><img src="https://cdn.hk01.com/di/media/images/dw/20261203/1205215545301929984785914.png/KOdiQ6zQk0vuRWvQYplmcgjkjXDkMhFmW1ZMKltWTCo" alt="ESET揭示了操作員的管理面板。（ESET）" "667" width="442" referrerpolicy="no-referrer"></figure><h2>手機防毒自救手冊：資安專家教3招自保排查可疑配對</h2><p>雖然Google已將已知的TZRat特徵納入Google Play Protect攔截名單，但惡意程式隨時可能出現變種，香港市民日常使用手機時務必做足以下防範：</p><blockquote><p>戒除隨意安裝APK的習慣：無論網頁彈出多麼逼真的「瀏覽器過期」或「安全憑證更新」提示，一律切勿經瀏覽器直接下載安裝.apk檔案，所有應用程式及更新只應透過官方Google Play商店進行。</p></blockquote><blockquote><p>嚴守「無障礙服務」大門：除非是明確需要輔助操作的可靠工具，否則任何一般應用程式（尤其是瀏覽器、影音播放或系統清理工具）要求開啟「無障礙服務」，均應直接拒絕。</p></blockquote><blockquote><p>留意異常發熱與配對紀錄：若發現手機在待機狀態下無故發熱、電量急劇消耗，或出現異常黑畫面，可前往手機「設定」＞「系統」＞「開發人員選項」＞「無線偵錯」，檢查「已配對的裝置」內有否出現可疑名稱（例如tz-admin@android）。萬一不幸中招且無法正常卸載，最穩妥的做法是立即斷開Wi-Fi及流動數據連線、使用另一部安全裝置更改所有網上銀行及社交平台密碼，並將受感染手機徹底「恢復原廠設定（Factory Reset）」。</p></blockquote><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 375 885" width="100%" "auto" style="font-family: -apple-system, BlinkMacSystemFont, 'PingFang HK', 'Microsoft JhengHei', sans-serif; background-color: #F0F6FC;">
+  <defs>
+    
+    <filter id="cardShadow" x="-2%" y="-2%" width="104%" "104%">
+      <fedropshadow dx="0" dy="2" stdDeviation="3" flood-color="#1E3A8A" flood-opacity="0.06"></fedropshadow>
+    </filter>
+  </defs>
+
+  
+  <rect width="375" "885" fill="#F0F6FC"></rect>
+
+  
+  <rect x="10" y="10" width="355" "92" rx="10" fill="#1D4ED8"></rect>
+  <text x="24" y="42" fill="#FFFFFF" font-size="21" font-weight="bold" letter-spacing="0.5">TZRat惡意木馬自我檢測表</text>
+  <text x="24" y="66" fill="#DBEAFE" font-size="14">對比正常手機與受感染徵兆，快速排查風險</text>
+  
+  <rect x="24" y="76" width="10" "10" rx="2" fill="#93C5FD"></rect>
+  <text x="39" y="85" fill="#EFF6FF" font-size="12">藍框：正常狀態</text>
+  <rect x="148" y="76" width="10" "10" rx="2" fill="#FCA5A5"></rect>
+  <text x="163" y="85" fill="#EFF6FF" font-size="12">紅底：木馬感染特徵</text>
+
+  
+  <g transform="translate(10, 112)">
+    <rect width="355" "134" rx="10" fill="#FFFFFF" filter="url(#cardShadow)"></rect>
+    
+    <rect x="12" y="10" width="5" "18" rx="2.5" fill="#2563EB"></rect>
+    <text x="24" y="25" fill="#1E3A8A" font-size="17" font-weight="bold">1. 螢幕錄製提示</text>
+    
+    <rect x="12" y="36" width="331" "40" rx="6" fill="#EFF6FF"></rect>
+    <text x="22" y="61" fill="#1E40AF" font-size="15">
+      <tspan font-weight="bold">正常：</tspan>頂部狀態列顯示錄影/投屏圖示或紅點
+    </text>
+    
+    <rect x="12" y="82" width="331" "42" rx="6" fill="#FEF2F2"></rect>
+    <text x="22" y="108" fill="#B91C1C" font-size="15" font-weight="bold">
+      <tspan>感染：</tspan><tspan font-weight="normal">零提示、零紅點，背後透過scrcpy隱形直播</tspan>
+    </text>
+  </g>
+
+  
+  <g transform="translate(10, 256)">
+    <rect width="355" "134" rx="10" fill="#FFFFFF" filter="url(#cardShadow)"></rect>
+    <rect x="12" y="10" width="5" "18" rx="2.5" fill="#2563EB"></rect>
+    <text x="24" y="25" fill="#1E3A8A" font-size="17" font-weight="bold">2. 開發者選項</text>
+    
+    <rect x="12" y="36" width="331" "40" rx="6" fill="#EFF6FF"></rect>
+    <text x="22" y="61" fill="#1E40AF" font-size="15">
+      <tspan font-weight="bold">正常：</tspan>預設關閉，或僅由用家手動開啟
+    </text>
+    
+    <rect x="12" y="82" width="331" "42" rx="6" fill="#FEF2F2"></rect>
+    <text x="22" y="108" fill="#B91C1C" font-size="15" font-weight="bold">
+      <tspan>感染：</tspan><tspan font-weight="normal">自動連擊7次開啟，並自動啟用無線偵錯</tspan>
+    </text>
+  </g>
+
+  
+  <g transform="translate(10, 400)">
+    <rect width="355" "150" rx="10" fill="#FFFFFF" filter="url(#cardShadow)"></rect>
+    <rect x="12" y="10" width="5" "18" rx="2.5" fill="#2563EB"></rect>
+    <text x="24" y="25" fill="#1E3A8A" font-size="17" font-weight="bold">3. 無線偵錯配對名單</text>
+    
+    <rect x="12" y="36" width="331" "40" rx="6" fill="#EFF6FF"></rect>
+    <text x="22" y="61" fill="#1E40AF" font-size="15">
+      <tspan font-weight="bold">正常：</tspan>空白，或僅有自己常用的電腦名稱
+    </text>
+    
+    <rect x="12" y="82" width="331" "58" rx="6" fill="#FEF2F2"></rect>
+    <text x="22" y="105" fill="#B91C1C" font-size="15" font-weight="bold">
+      <tspan>感染：</tspan><tspan font-weight="normal">出現「tz-admin@android」等</tspan>
+    </text>
+    <text x="67" y="128" fill="#B91C1C" font-size="15">不明自配對陌生裝置</text>
+  </g>
+
+  
+  <g transform="translate(10, 560)">
+    <rect width="355" "150" rx="10" fill="#FFFFFF" filter="url(#cardShadow)"></rect>
+    <rect x="12" y="10" width="5" "18" rx="2.5" fill="#2563EB"></rect>
+    <text x="24" y="25" fill="#1E3A8A" font-size="17" font-weight="bold">4. 系統應用卸載反應</text>
+    
+    <rect x="12" y="36" width="331" "40" rx="6" fill="#EFF6FF"></rect>
+    <text x="22" y="61" fill="#1E40AF" font-size="15">
+      <tspan font-weight="bold">正常：</tspan>點擊「解除安裝」即可順利確認移除
+    </text>
+    
+    <rect x="12" y="82" width="331" "58" rx="6" fill="#FEF2F2"></rect>
+    <text x="22" y="105" fill="#B91C1C" font-size="15" font-weight="bold">
+      <tspan>感染：</tspan><tspan font-weight="normal">畫面自動模擬點擊「取消」或</tspan>
+    </text>
+    <text x="67" y="128" fill="#B91C1C" font-size="15">「返回」鍵，強制阻撓卸載</text>
+  </g>
+
+  
+  <g transform="translate(10, 720)">
+    <rect width="355" "134" rx="10" fill="#FFFFFF" filter="url(#cardShadow)"></rect>
+    <rect x="12" y="10" width="5" "18" rx="2.5" fill="#2563EB"></rect>
+    <text x="24" y="25" fill="#1E3A8A" font-size="17" font-weight="bold">5. 待機狀態耗電與發熱</text>
+    
+    <rect x="12" y="36" width="331" "40" rx="6" fill="#EFF6FF"></rect>
+    <text x="22" y="61" fill="#1E40AF" font-size="15">
+      <tspan font-weight="bold">正常：</tspan>電量平穩消耗，機身保持常溫
+    </text>
+    
+    <rect x="12" y="82" width="331" "42" rx="6" fill="#FEF2F2"></rect>
+    <text x="22" y="108" fill="#B91C1C" font-size="15" font-weight="bold">
+      <tspan>感染：</tspan><tspan font-weight="normal">待機無故劇烈發熱，背景串流致耗電急升</tspan>
+    </text>
+  </g>
+
+  
+  <text x="14" y="874" fill="#475569" font-size="12">資料來源：網絡安全技術分析資料</text>
+  <text x="361" y="874" fill="#1E3A8A" font-size="12" font-weight="bold" text-anchor="end">《香港01》製圖</text>
+</svg><p><b>資料來源：</b><a href="https://www.eset.com/blog/en/research/silent-takeover-new-android-malware-secretly-streams-screens/"><b>ESET</b></a></p><blockquote><p>黃浩晉</p><p>《香港01》數碼生活版記者，時刻緊貼全球科技趨勢，專門搜羅最新手機情報、數碼產品實測及AI應用新知。致力以專業客觀的分析解構科技概念，助讀者一文看清業界最新動態，走在數碼潮流最尖端。</p></blockquote>
