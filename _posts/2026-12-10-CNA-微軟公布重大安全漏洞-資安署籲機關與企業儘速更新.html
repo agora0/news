@@ -1,0 +1,14 @@
+---
+layout: post
+title: 微軟公布重大安全漏洞 資安署籲機關與企業儘速更新
+date: 2026-12-10 01:24:00.000000000 +00:00
+link: https://www.cna.com.tw/news/afe/202612100036.aspx
+categories: cna
+---
+
+<figure class="floatImg center">
+                      <picture style="--aspect-ratio:1280/858;">
+                          <source media="(max-width: 800px)" srcset="https://imgcdn.cna.com.tw/www/WebPhotos/800/20261210/1280x858_wmkn_693856725690_0.jpg 1x, https://imgcdn.cna.com.tw/www/WebPhotos/1024/20261210/1280x858_wmkn_693856725690_0.jpg 2x">
+                          <source media="(min-width: 801px)" srcset="https://imgcdn.cna.com.tw/www/WebPhotos/1024/20261210/1280x858_wmkn_693856725690_0.jpg">
+                          <img src="https://imgcdn.cna.com.tw/www/WebPhotos/800/20261210/1280x858_wmkn_693856725690_0.jpg" fetchpriority="high" alt="微軟位於法國巴黎的大樓外觀。（路透社）" referrerpolicy="no-referrer">
+                      </picture><figcaption class="picinfo">微軟位於法國巴黎的大樓外觀。（路透社）</figcaption></figure><p>（中央社記者<a class="author" href="https://www.cna.com.tw/author/0107/">趙敏雅</a>台北10日電）數發部資安署表示，美商微軟（Microsoft）公布一項影響Microsoft IIS搭配傳統ASP.NET（.NET Framework）環境的重大遠端程式碼執行（RCE）安全弱點，未經身分驗證的遠端攻擊者僅透過發送特製HTTP請求，即可於伺服器端執行任意程式碼。</p><p>資安署發布新聞稿表示，微軟8日公布一項影響Microsoft IIS搭配傳統ASP.NET（.NET Framework）環境的重大遠端程式碼執行（RCE）安全弱點，編號CVE-2026-142748，也稱NemesIIS，在通用弱點評分系統的風險評分高達9.8分，屬於「嚴重」（Critical）等級。</p><p>資安署說明，此漏洞利用門檻極低且對外網站暴露面廣泛，未經身分驗證的遠端攻擊者無須取得帳號密碼，僅透過發送特製HTTP請求，就能在伺服器端執行任意程式碼。資安署已發布資安警訊，呼籲各政府機關、關鍵基礎設施與企業應儘速盤點受影響系統，並完成安全性更新，防範潛在資安威脅。</p><p>資安署指出，經檢視相關技術情資，目前國際間尚未出現大規模實際入侵案例，也未列入美國網路安全暨基礎設施安全局（CISA）已知遭利用漏洞清單（KEV），但國外資安研究團隊已公開概念驗證展示，顯示即使在預設安裝環境下仍可能遭到利用，具有高度迫切修補需求。</p><p>資安署表示，掌握該重大弱點資訊後，已透過資安警訊通報機制通知各相關單位，各機關應密切注意微軟官方發布的更新指南，優先針對對外開放的網站伺服器進行清查與修補作業。</p><p>資安署說明，這次弱點存在於傳統ASP.NET執行階段動態編譯流程，屬於程式碼注入缺陷。攻擊者傳送含有特殊編碼字元的HTTP URL路徑，網站伺服器處理此路徑時，攻擊者傳送的內容將可能擴散到ASP.NET動態產生的原始碼，經編譯與執行後，使攻擊者取得網站工作處理程序（w3wp.exe）的執行權限，恐造成敏感資料外洩、網站遭竄改，甚至成為滲透內部網路的跳板。</p><p>資安署指出，此次受波及範圍涵蓋搭配傳統ASP.NET（.NET Framework）的Microsoft IIS環境（包含Windows Server2012至2025等版本）；採用ASP.NET Core、.NET Core2及.NET 5以上版本的系統則不受影響。</p><div id="taboola-mid-article-text-links"></div><p>為了有效防杜資安風險，資安署建議，各使用單位立即盤點內部與對外暴露的IIS網站伺服器，依據微軟安全回應中心（MSRC）發布的12月安全更新清單，對應各別作業系統與.NET Framework版本安裝正確修補程式，並完成系統重新啟動及確認安裝結果。</p><p>資安署表示，若因業務考量暫時無法停機更新，應先透過網頁應用程式防火牆（WAF），部署廠商針對NemesIIS釋出的防護規則，作為暫時性緩解措施，但仍須儘速修補。此外，系統管理人員應加強檢視IIS存取日誌，確認是否出現異常編碼的URL路徑，並清查w3wp.exe是否產生異常子程序，如cmd.exe或powershell.exe，以及非預期的對外連線，確保資通環境安全。（編輯：張均懋）1151210</p>
