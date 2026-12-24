@@ -1,0 +1,213 @@
+---
+layout: post
+title: GhostBroker木馬病毒133漏洞清零幣圈資產！iPhone Android都中招
+date: 2026-12-24 05:27:21.000000000 +00:00
+link: https://hk01.com/sns/article/60425426
+categories: hk01
+---
+
+<img src="https://cdn.hk01.com/di/media/images/dw/20261224/1212758752256593920925317.jpeg/c59CjNpzj0CaVJRsAxyW4FPevsBzqaPBJwE65ScBOuU" referrerpolicy="no-referrer"><blockquote><p>【iPhone Android 木馬病毒即時安全風險】 根據網絡安全機構 ESET 研究報告（2026 年 12 月 17 日） 揭露，假冒加密貨幣投資平台「AuroraEx」自 2026 年 10 月下旬起，散播兩款跨平台流動惡意軟件：Android 版「GhostBroker」與 iOS 版「DarkSwordBroker」，專門偷取加密貨幣錢包 App！</p></blockquote><div class="infogram-embed" data-id="9386bdd6-78cf-47e8-bf9f-073e3a5e6086" data-type="interactive" data-title="CH_遊戲動漫"></div><h3>GhostBroker 如何同時攻陷 Android 與 iPhone 用戶？</h3><p>過去「殺豬盤」式投資騙局，主要靠偽造獲利畫面誘騙受害人自行轉入泰達幣（USDT）並阻止提款；但據 ESET 美國新聞室公告 及科技安全媒體 BleepingComputer 報道 指出，黑客今次將詐騙網站直接升級為「奪權分發器」，企圖連受害人平台以外的私密錢包資產一併掏空，而且分拆成Android版及iOS版，針對兩大智能手機平台的保安系統度身訂製：</p><figure><figcaption>GhostBroker 如何同時攻陷 Android 與 iPhone 用戶？（圖片來源：ESET 官方新聞室公告）</figcaption><img src="https://cdn.hk01.com/di/media/images/dw/20261224/1212756880821063680780456.png/VFZgIJUNHhbSU1ze8ILwjCKSBsoQ4hAejqEyNo6hMjY" alt="GhostBroker 如何同時攻陷 Android 與 iPhone 用戶？（圖片來源：ESET 官方新聞室公告）" "1080" width="1080" referrerpolicy="no-referrer"></figure><h2>Android 版 GhostBroker
+三星／小米／紅米／OPPO/vivo/OnePlus 均中招</h2><p><b>針對 Android 平台的 GhostBroker 表面上只是一個顯示 AuroraEx 網頁的精簡應用程式，但在背景會悄悄對比裝置韌體版本，動用其打包的 133 個漏洞利用設定檔。攻擊清單涵蓋多個主流品牌旗艦型號，包括 Google Pixel 10 系列、Samsung Galaxy S25 系列與 Galaxy Z Fold7、小米（Xiaomi 17T Pro）、Redmi、OPPO、OnePlus，以及 vivo 與旗下 iQOO Neo13。</b></p><p><b>利用 CVE-2026-43499（GhostLock） 及 CVE-2026-43284（Dirty Frag） 取得手機 Root 最高權限，靜默開啟無障礙服務、裝置管理員與螢幕截取進行遠端遙控。</b>一旦成功奪取 Root 權限，木馬便會繞過用戶手動批准，靜默開啟三項高危功能：</p><blockquote><p>無障礙服務（Accessibility Service）：讀取畫面文字及模擬點擊輸入。</p></blockquote><blockquote><p>裝置管理員權限（Device Admin）：鎖定自身，阻止受害人輕易卸載。</p></blockquote><blockquote><p>螢幕截取與遠端遙控：透過硬編碼的 WebSocket 指令伺服器即時串流螢幕畫面，讓黑客在後台直接模擬按鍵、滑動、輸入文字及調整音量。</p></blockquote><p><a href="https://www.eset.com/us/about/newsroom/research/eset-discovers-ghostbroker-android-darkswordbroker-ios-malware/"><b>網絡安全機構 ESET ｜Android 版「GhostBroker」研究報告官方新聞室公告頁面</b></a></p><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 375 755" width="100%" "auto" style="font-family: -apple-system, BlinkMacSystemFont, 'PingFang HK', 'Microsoft JhengHei', sans-serif;">
+  <defs>
+    <style>
+      .bg-main { fill: #F0F7FF; }
+      .card { fill: #FFFFFF; stroke: #D6E6F8; stroke-width: 1; }
+      .accent-bar { fill: #1A73E8; }
+      .text-title { fill: #0F2942; font-weight: 800; }
+      .text-sub { fill: #3E5C76; font-weight: 600; }
+      .text-body { fill: #2C3E50; }
+      .text-blue { fill: #1558B0; font-weight: 700; }
+      .text-alert { fill: #C0392B; font-weight: 700; }
+      .text-muted { fill: #607D8B; }
+      .badge-bg { fill: #E3F0FF; }
+      .badge-red { fill: #FDECEA; }
+    </style>
+  </defs>
+
+  
+  <rect x="0" y="0" width="375" "755" class="bg-main"></rect>
+  <rect x="0" y="0" width="375" "6" class="accent-bar"></rect>
+
+  
+  <text x="16" y="34" font-size="13" class="text-blue">Android 資安警報｜偽裝 AuroraEx 網頁應用</text>
+  <text x="16" y="64" font-size="23" class="text-title">GhostBroker 木馬侵襲</text>
+  <text x="16" y="88" font-size="16" class="text-sub">133 個漏洞設定檔 奪權遠端遙控</text>
+
+  
+  <rect x="12" y="104" width="351" "178" rx="10" class="card"></rect>
+  <rect x="12" y="104" width="5" "178" rx="2" class="accent-bar"></rect>
+  <text x="28" y="130" font-size="16" class="text-title">受影響品牌及點名旗艦</text>
+
+  
+  <rect x="28" y="144" width="152" "32" rx="6" class="badge-bg"></rect>
+  <text x="38" y="165" font-size="14" class="text-blue">Google Pixel 10 系列</text>
+
+  <rect x="188" y="144" width="161" "32" rx="6" class="badge-bg"></rect>
+  <text x="198" y="165" font-size="14" class="text-blue">Samsung S25 / Fold7</text>
+
+  
+  <rect x="28" y="184" width="152" "32" rx="6" class="badge-bg"></rect>
+  <text x="38" y="205" font-size="14" class="text-blue">Xiaomi 17T Pro</text>
+
+  <rect x="188" y="184" width="161" "32" rx="6" class="badge-bg"></rect>
+  <text x="198" y="205" font-size="14" class="text-blue">vivo / iQOO Neo13</text>
+
+  
+  <rect x="28" y="224" width="102" "32" rx="6" class="badge-bg"></rect>
+  <text x="58" y="245" font-size="14" class="text-blue">Redmi</text>
+
+  <rect x="138" y="224" width="102" "32" rx="6" class="badge-bg"></rect>
+  <text x="169" y="245" font-size="14" class="text-blue">OPPO</text>
+
+  <rect x="248" y="224" width="101" "32" rx="6" class="badge-bg"></rect>
+  <text x="270" y="245" font-size="14" class="text-blue">OnePlus</text>
+
+  <text x="28" y="272" font-size="12" class="text-muted">背景悄悄比對裝置韌體版本，自動配對攻擊檔</text>
+
+  
+  <rect x="12" y="294" width="351" "122" rx="10" class="card"></rect>
+  <rect x="12" y="294" width="5" "122" rx="2" fill="#E74C3C"></rect>
+  <text x="28" y="320" font-size="16" class="text-title">利用 2 大漏洞奪取 Root 最高權限</text>
+
+  <rect x="28" y="334" width="156" "66" rx="8" class="badge-red"></rect>
+  <text x="38" y="357" font-size="14" class="text-alert">CVE-2026-43499</text>
+  <text x="38" y="378" font-size="15" class="text-title">GhostLock</text>
+  <text x="38" y="393" font-size="12" class="text-muted">底層提權漏洞</text>
+
+  <rect x="194" y="334" width="155" "66" rx="8" class="badge-red"></rect>
+  <text x="204" y="357" font-size="14" class="text-alert">CVE-2026-43284</text>
+  <text x="204" y="378" font-size="15" class="text-title">Dirty Frag</text>
+  <text x="204" y="393" font-size="12" class="text-muted">底層提權漏洞</text>
+
+  
+  <rect x="12" y="428" width="351" "266" rx="10" class="card"></rect>
+  <rect x="12" y="428" width="5" "266" rx="2" class="accent-bar"></rect>
+  <text x="28" y="454" font-size="16" class="text-title">繞過用戶批准：靜默開啟 3 大功能</text>
+
+  
+  <circle cx="42" cy="488" r="14" class="accent-bar"></circle>
+  <text x="38" y="493" font-size="14" font-weight="800" fill="#FFFFFF">1</text>
+  <text x="66" y="486" font-size="15" class="text-title">無障礙服務 (Accessibility)</text>
+  <text x="66" y="507" font-size="14" class="text-body">
+    <tspan x="66" dy="0">直接讀取畫面文字，並模擬</tspan>
+    <tspan x="66" dy="19">點擊與輸入操作。</tspan>
+  </text>
+
+  <line x1="28" y1="538" x2="347" y2="538" stroke="#E3F0FF" stroke-width="1.5"></line>
+
+  
+  <circle cx="42" cy="566" r="14" class="accent-bar"></circle>
+  <text x="38" y="571" font-size="14" font-weight="800" fill="#FFFFFF">2</text>
+  <text x="66" y="564" font-size="15" class="text-title">裝置管理員 (Device Admin)</text>
+  <text x="66" y="585" font-size="14" class="text-body">
+    <tspan x="66" dy="0">鎖定木馬自身權限，阻止受</tspan>
+    <tspan x="66" dy="19">害用戶輕易卸載應用程式。</tspan>
+  </text>
+
+  <line x1="28" y1="616" x2="347" y2="616" stroke="#E3F0FF" stroke-width="1.5"></line>
+
+  
+  <circle cx="42" cy="644" r="14" class="accent-bar"></circle>
+  <text x="38" y="649" font-size="14" font-weight="800" fill="#FFFFFF">3</text>
+  <text x="66" y="642" font-size="15" class="text-title">螢幕截取與遠端遙控</text>
+  <text x="66" y="663" font-size="14" class="text-body">
+    <tspan x="66" dy="0">經 WebSocket 即時串流畫面，</tspan>
+    <tspan x="66" dy="19">後台模擬滑動、輸入及調音量。</tspan>
+  </text>
+
+  
+  <text x="16" y="722" font-size="12" class="text-muted">資料來源：用戶提供之資安報告文本（已更正 vivo 拼寫）</text>
+  <text x="16" y="742" font-size="13" class="text-blue">《香港01》製圖</text>
+</svg><h3>iPhone 版 DarkSwordBroker
+扮 VPN 盜取150款加密貨幣錢包 App</h3><p>同一假投資網站亦散播名為 DarkSwordBroker （ESET 偵測代號：iOS/DarkSwordBroker.A）的惡意軟件，偽裝成免費 VPN「AuraTunnel」，鎖定 iPhone ，集中搜刮 Keychain（鑰匙圈） 密碼、Apple Notes（備忘錄） 資料，以及超過 150 款加密貨幣錢包 App 的資料容器。  研究顯示行動初期透過社交工程接觸並帶有中文介面元素，華語用戶為主要目標之一。</p><p><a href="https://www.eset.com/blog/en/research/trading-trouble-ghostbroker-roots-android-devices-darkswordbroker-targets-ios/"><b>網絡安全機構 ESET ｜IOS 版「DarkSwordBroker」研究報告官方新聞室公告頁面</b></a></p><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 375 685" width="100%" "auto" style="font-family: -apple-system, BlinkMacSystemFont, 'PingFang HK', 'Microsoft JhengHei', sans-serif;">
+  <defs>
+    <style>
+      .bg-main { fill: #F0F7FF; }
+      .card { fill: #FFFFFF; stroke: #D6E6F8; stroke-width: 1; }
+      .accent-bar { fill: #1A73E8; }
+      .text-title { fill: #0F2942; font-weight: 800; }
+      .text-sub { fill: #3E5C76; font-weight: 600; }
+      .text-body { fill: #2C3E50; }
+      .text-blue { fill: #1558B0; font-weight: 700; }
+      .text-alert { fill: #C0392B; font-weight: 700; }
+      .text-muted { fill: #607D8B; }
+      .badge-bg { fill: #E3F0FF; }
+      .badge-red { fill: #FDECEA; }
+    </style>
+  </defs>
+
+  
+  <rect x="0" y="0" width="375" "685" class="bg-main"></rect>
+  <rect x="0" y="0" width="375" "6" class="accent-bar"></rect>
+
+  
+  <text x="16" y="34" font-size="13" class="text-blue">iOS 資安警報｜偽裝免費 VPN 應用</text>
+  <text x="16" y="64" font-size="22" class="text-title">DarkSwordBroker 木馬</text>
+  <text x="16" y="88" font-size="16" class="text-sub">鎖定 iPhone 盜取逾 150 款幣圈錢包</text>
+
+  
+  <rect x="12" y="106" width="351" "128" rx="10" class="card"></rect>
+  <rect x="12" y="106" width="5" "128" rx="2" class="accent-bar"></rect>
+  <text x="28" y="132" font-size="16" class="text-title">散播來源與偽裝身分</text>
+
+  <rect x="28" y="146" width="152" "44" rx="6" class="badge-bg"></rect>
+  <text x="38" y="165" font-size="12" class="text-muted">假冒免費 VPN 名稱</text>
+  <text x="38" y="183" font-size="15" class="text-blue">AuraTunnel</text>
+
+  <rect x="188" y="146" width="161" "44" rx="6" class="badge-bg"></rect>
+  <text x="198" y="165" font-size="12" class="text-muted">散播源頭（假投資網）</text>
+  <text x="198" y="183" font-size="15" class="text-blue">AuroraEx</text>
+
+  <rect x="28" y="198" width="321" "26" rx="5" class="badge-red"></rect>
+  <text x="38" y="216" font-size="13" class="text-alert">ESET 偵測代號：iOS/DarkSwordBroker.A</text>
+
+  
+  <rect x="12" y="246" width="351" "264" rx="10" class="card"></rect>
+  <rect x="12" y="246" width="5" "264" rx="2" fill="#E74C3C"></rect>
+  <text x="28" y="272" font-size="16" class="text-title">集中搜刮 3 大機密資料</text>
+
+  
+  <circle cx="42" cy="308" r="14" class="accent-bar"></circle>
+  <text x="38" y="313" font-size="14" font-weight="800" fill="#FFFFFF">1</text>
+  <text x="66" y="306" font-size="15" class="text-title">超過 150 款加密貨幣錢包</text>
+  <text x="66" y="327" font-size="14" class="text-body">
+    <tspan x="66" dy="0">直接竊取錢包 App 的資料容器，</tspan>
+    <tspan x="66" dy="19">危害用戶於平台以外的資產。</tspan>
+  </text>
+
+  <line x1="28" y1="358" x2="347" y2="358" stroke="#E3F0FF" stroke-width="1.5"></line>
+
+  
+  <circle cx="42" cy="386" r="14" class="accent-bar"></circle>
+  <text x="38" y="391" font-size="14" font-weight="800" fill="#FFFFFF">2</text>
+  <text x="66" y="384" font-size="15" class="text-title">Keychain（鑰匙圈）密碼</text>
+  <text x="66" y="405" font-size="14" class="text-body">
+    <tspan x="66" dy="0">集中擷取系統內儲存的各類帳密</tspan>
+    <tspan x="66" dy="19">與敏感驗證憑證資料。</tspan>
+  </text>
+
+  <line x1="28" y1="436" x2="347" y2="436" stroke="#E3F0FF" stroke-width="1.5"></line>
+
+  
+  <circle cx="42" cy="464" r="14" class="accent-bar"></circle>
+  <text x="38" y="469" font-size="14" font-weight="800" fill="#FFFFFF">3</text>
+  <text x="66" y="462" font-size="15" class="text-title">Apple Notes（備忘錄）資料</text>
+  <text x="66" y="483" font-size="14" class="text-body">
+    <tspan x="66" dy="0">搜刮用戶日常記錄的私密筆記、</tspan>
+    <tspan x="66" dy="19">備份密碼或助記詞。</tspan>
+  </text>
+
+  
+  <rect x="12" y="522" width="351" "102" rx="10" class="card"></rect>
+  <rect x="12" y="522" width="5" "102" rx="2" class="accent-bar"></rect>
+  <text x="28" y="548" font-size="16" class="text-title">攻擊特徵：華語用戶為主要目標</text>
+  <text x="28" y="573" font-size="14" class="text-body">
+    <tspan x="28" dy="0">• 行動初期經社交工程接觸，採邀請制誘導安裝</tspan>
+    <tspan x="28" dy="21">• 介面帶中文元素，但未經官方 App Store 分發</tspan>
+  </text>
+  <text x="28" y="614" font-size="12" class="text-muted">註：目前未能確定具體受害者人數及香港受影響範圍</text>
+
+  
+  <text x="16" y="652" font-size="12" class="text-muted">資料來源：ESET 資安研究報告（2026年12月）</text>
+  <text x="16" y="672" font-size="13" class="text-blue">《香港01》製圖</text>
+</svg><h2>重新開機不能徹底清除 GhostBroker 感染？</h2><p>不少 Android 用戶發現手機異常發熱或懷疑中毒後，習慣以「重新開機」解決問題。然而，這正是新一代 Root 木馬的最大盲點：重新開機雖然會結束漏洞利用所取得的當下臨時 Root 狀態，但並不等於清除了手機內的惡意感染源。</p><figure><figcaption>ESET 安全研究團隊揭露假投資平台散播雙平台木馬之警告與官方說明（圖片來源：ESET 官方新聞室公告）</figcaption><img src="https://cdn.hk01.com/di/media/images/dw/20261224/1212750680259825664520817.png/aHHDDQt1w-2Chtozey5CgV6Se_v4D97rXl6WsV5elrE" alt="ESET 安全研究團隊揭露假投資平台散播雙平台木馬之警告與官方說明（圖片來源：ESET 官方新聞室公告）" "1858" width="2424" referrerpolicy="no-referrer"></figure><p>只要受感染的應用程式仍留在裝置內，或在手機重新連線後啟動，攻擊者仍可藉助先前已靜默啟用的「無障礙服務」與「裝置管理員」權限維持控制，甚至重新觸發漏洞再次奪權。</p><h2>懷疑中招怎解決？雙平台即時應變步驟</h2><p>如果曾經透過不明連結下載「AuroraEx」投資 App、「AuraTunnel」免費 VPN，或發現手機無故亮屏及耗電異常，應立即按以下步驟處理：</p><figure><figcaption></figcaption><img src="https://cdn.hk01.com/di/media/images/dw/20261224/1212754360895803392306948.jpeg/Q5WLWMvym7-bxpzH-ZHE6JMftRPZwMDVh52_y4edv8s" alt="" "1530" width="2720" referrerpolicy="no-referrer"></figure><p><b>1。即時斷網隔離：</b>立即開啟飛行模式，並關閉 Wi-Fi 與流動數據，截斷木馬回傳資料及 WebSocket 遠端遙控通道。</p><figure><figcaption>立即開啟飛行模式，並關閉 Wi-Fi 與流動數據，截斷木馬回傳資料及 WebSocket 遠端遙控通道。</figcaption><img src="https://cdn.hk01.com/di/media/images/dw/20261224/1212755183646281728294857.jpeg/ZwP0olZK7P22HnZrmTs6cDnDvQrodg1JN5otATeaLQE" alt="立即開啟飛行模式，並關閉 Wi-Fi 與流動數據，截斷木馬回傳資料及 WebSocket 遠端遙控通道。" "1530" width="2720" referrerpolicy="no-referrer"></figure><p><b>2。改用安全裝置轉移資產：</b>切勿在懷疑受感染的手機上輸入密碼或登入錢包。應立即使用另一部完全乾淨的裝置，將加密貨幣資產轉移至全新建立且重新生成助記詞的錢包地址，同時更改銀行、電郵及交易所密碼並啟用雙重認證（2FA）。</p><figure><figcaption>切勿在懷疑受感染的手機上輸入密碼或登入錢包。應立即使用另一部完全乾淨的裝置。</figcaption><img src="https://cdn.hk01.com/di/media/images/dw/20261224/1212754881455067136694035.jpeg/GjYwUEovncuPKbqChxJ9XFQ484-eAsl4xVtkjMVbZIw" alt="切勿在懷疑受感染的手機上輸入密碼或登入錢包。應立即使用另一部完全乾淨的裝置。" "1530" width="2720" referrerpolicy="no-referrer"></figure><p><b>3。徹底清除與更新系統：</b></p><p><b>Android 用戶：</b>由於可能涉及 Root 及裝置管理員鎖定，普通卸載未必能根除，最穩妥做法是在備份相片及純文字資料後執行恢復原廠設定（Factory Reset），重新啟用後務必檢查並安裝 2026 年 11 月 5 日或之後的 Android 安全修補程式。</p><figure><figcaption>Android 用戶：在備份相片及純文字資料後執行恢復原廠設定（Factory Reset）</figcaption><img src="https://cdn.hk01.com/di/media/images/dw/20261224/1212755691593273344567923.jpeg/oC9CnQHNUUiY7BTR1toTMPvavBT5_4wNaYEIzWmBCM0" alt="Android 用戶：在備份相片及純文字資料後執行恢復原廠設定（Factory Reset）" "1530" width="2720" referrerpolicy="no-referrer"></figure><p><b>iPhone 用戶：</b>立即刪除「AuraTunnel」及檢查並移除任何不明 VPN 或裝置管理描述檔，將系統更新至最新 iOS 版本（至少須高於已修補相關漏洞的 iOS 18.7.2 / 26.1）；若擔心 Keychain 或備忘錄外洩，應一併重設所有儲存密碼。</p><figure><figcaption>iPhone 用戶：立即刪除「AuraTunnel」及檢查並移除任何不明 VPN 或裝置管理描述檔，將系統更新至最新 iOS 版本（至少須高於已修補相關漏洞的 iOS 18.7.2 / 26.1）</figcaption><img src="https://cdn.hk01.com/di/media/images/dw/20261224/1212756247518908416360279.jpeg/a0Jkyc-8c9rTCUXhkXbpZhF_u3M5xk5vH3Tmgh905oI" alt="iPhone 用戶：立即刪除「AuraTunnel」及檢查並移除任何不明 VPN 或裝置管理描述檔，將系統更新至最新 iOS 版本（至少須高於已修補相關漏洞的 iOS 18.7.2 / 26.1）" "1530" width="2720" referrerpolicy="no-referrer"></figure><blockquote><p>作者：鍾世傑 Chung Sai Kit</p><p>香港01科技玩物高級編輯，擁有逾20年大型傳媒編採資歷。熱愛數碼生活、動漫玩具與Gadget評測，既追逐科技潮流，亦深耕流行文化，以接地氣又富洞察力的文字與讀者分享世界。</p></blockquote>
