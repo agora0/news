@@ -1,0 +1,125 @@
+---
+layout: post
+title: Android木馬病毒偽裝File Manager偷銀行短訊兼控螢幕 用家如何避
+date: 2026-12-30 16:05:32.000000000 +00:00
+link: https://hk01.com/sns/article/60427294
+categories: hk01
+---
+
+<img src="https://cdn.hk01.com/di/media/images/dw/20261230/1214939000872112128089261.jpeg/fiVEL_7_qKDPu6_G7SBx1THihviUj4G6EFm__RBZv_0" referrerpolicy="no-referrer"><blockquote><p>偽裝「File Manager」Android木馬現身，偷短訊兼控螢幕3大權限要避開｜一款名為「File Manager」的Android應用程式表面看似普通檔案管理工具，實際上卻是極具威脅的遠端存取木馬（RAT）。網絡安全研究員近日發現這款名為CoreServices的惡意程式，不但可以讀取短訊偷走一次性驗證碼、開啟前後鏡頭及串流螢幕，更能冒充用家模擬觸控操作其他應用程式。用家在安裝來歷不明的應用程式前，必須學會分辨哪些危險權限絕不應輕易批准。</p></blockquote><figure><figcaption>一款名為「File Manager」的Android應用程式表面看似普通檔案管理工具，實際上卻是極具威脅的遠端存取木馬病毒（RAT），Android用家要小心！</figcaption><img src="https://cdn.hk01.com/di/media/images/dw/20261230/1214942024625557504316270.jpeg/Jxse7491vcJIeWpAFuBLBU23qDMwaZRkmB1ENJgdRDQ" alt="一款名為「File Manager」的Android應用程式表面看似普通檔案管理工具，實際上卻是極具威脅的遠端存取木馬病毒（RAT），Android用家要小心！" "315" width="640" referrerpolicy="no-referrer"></figure><h3>CoreServices木馬偽裝File Manager運作</h3><p>網絡安全研究員Anurag（@Malwarehunterr）於早前（2026年12月26日）進行威脅搜尋時，發現這款此前未有紀錄的Android遠端存取木馬。樣本檔案名為CoreServices.apk，安裝後顯示名稱為「File Manager」，套件名稱則是com.core.services。該木馬體積僅有94,863位元組，支援Android 7.0或以上版本。分析結果顯示，程式會主動連接預設的控制伺服器，每20秒傳送一次訊號，並在斷線後自動重連；首次連線時更會將裝置識別碼、生產商、型號、Android版本及電池狀態回傳，方便攻擊者掌握受害手機資料後再決定下一步指令。</p><div class="infogram-embed" data-id="9386bdd6-78cf-47e8-bf9f-073e3a5e6086" data-type="interactive" data-title="CH_遊戲動漫"></div><h3>讀取短訊偷驗證碼同監控螢幕</h3><p>這款木馬病毒最令人擔憂的地方，在於其索取的系統權限大得離譜。除了能夠讀取及傳送短訊，意味著銀行、電郵與社交平台傳送的一次性驗證碼有機會被截取，甚至被攻擊者冒用手機號碼發送短訊之外，它亦能隨時啟動前後鏡頭拍攝照片、即時串流螢幕畫面及進行截圖，用家在手機上的一舉一動皆無所遁形。更誇張的是，程式會透過濫用Android無障礙服務來模擬觸控及滑動動作，變相直接代替用家操作其他應用程式；配合列出與上傳檔案以及遠端執行指令等功能，整部手機幾乎等同交由陌生人全面操控。為了長期潛伏，木馬更會隱藏應用程式圖示並要求裝置管理員權限，重新開機後依然會自動運行，令用家難以察覺及刪除。</p><figure><figcaption>銀行、電郵與社交平台傳送的一次性驗證碼有機會被木馬病毒截取</figcaption><img src="https://cdn.hk01.com/di/media/images/dw/20261230/1214939676884865024921086.jpeg/gF_z6OZl_aKRBbZx76ORMDTcGzZvx6omrdlqPa3Zaj0" alt="銀行、電郵與社交平台傳送的一次性驗證碼有機會被木馬病毒截取" "800" width="1280" referrerpolicy="no-referrer"></figure><h3>控制面板可改名換圖示 唔好只睇App名</h3><p>研究員同時指出，攻擊者使用的網頁控制面板內置應用程式生成器，可以隨意更改應用程式名稱與圖示再重新打包。換言之，今次曝光的樣本名為「File Manager」，但下一個變種隨時可以偽裝成相簿、系統清理工具甚至其他日常實用軟件，單靠名稱和圖示辨認根本毫無保障。這種攻擊手法與近年多款Android木馬相似，同樣是透過濫用無障礙服務、攔截短訊及鎖定裝置管理員權限防止移除。不過用家暫時亦無須過度恐慌，現時公開報告主要是基於靜態分析與公開基礎設施資料，暫未有證據顯示受感染手機的實際數量，亦未發現這款程式曾在Google Play商店上架，但日常仍須保持高度警覺。</p><figure><figcaption>大家堅持只在Google Play商店或可信來源下載應用程式</figcaption><img src="https://cdn.hk01.com/di/media/images/dw/20261230/1214939153318285312679058.jpeg/foelqWf1TFk2zmH-vksbel7-fzukOA63aM-2AmjPtgI" alt="大家堅持只在Google Play商店或可信來源下載應用程式" "558" width="1000" referrerpolicy="no-referrer"></figure><h3>安裝工具類App 3大權限要即停</h3><p>對Android用家而言，自保的第一步是堅持只在Google Play商店或可信來源下載應用程式，並確保系統內建的Google Play Protect保持開啟狀態，讓系統自動檢查來自外部來源且可能有害的程式。第二步是在授予權限前審視其合理性：正常的檔案管理應用程式絕對毋須讀取短訊、毋須透過無障礙服務控制螢幕，更加不需要裝置管理員權限；一旦見到工具類App索取這三項權限，應立即拒絕並停止安裝。第三步則是定期檢查Android設定內的完整應用程式清單，因為木馬即使隱藏了桌面圖示，仍會在系統清單中現形，同時亦應檢查哪些程式獲得了無障礙與裝置管理員權限，見到陌生項目必須立即取消。此外，重要帳戶應盡量改用驗證器應用程式或硬件金鑰取代短訊驗證碼，減低短訊被截取帶來的風險。</p><figure><figcaption>有機會透過手機的「無障礙服務」模擬觸控和滑動，變相可以代替用戶操作其他應用程式</figcaption><img src="https://cdn.hk01.com/di/media/images/dw/20261230/1214939073983025152621034.png/x_bEkFs-XrCJYjNXGWQdSKT9vS17eQdTBo0k5gaNJOY" alt="有機會透過手機的「無障礙服務」模擬觸控和滑動，變相可以代替用戶操作其他應用程式" "740" width="1024" referrerpolicy="no-referrer"></figure><h3>懷疑手機中木馬應該點處理？</h3><p>萬一懷疑自己的手機已經受感染，切忌直接在同一部手機上更改密碼，因為螢幕畫面可能正受到攻擊者實時監控。正確的應急做法是立即使用另一部可信裝置更改所有重要帳戶密碼，隨後回到受影響手機取消可疑程式的裝置管理員權限並將其解除安裝；若遇上無法刪除的情況，便應向手機生產商尋求支援，或者在備份重要個人檔案後考慮將手機回復至原廠設定。今次事件最大的警示並非「File Manager」這個名稱本身，而是任何來歷不明的工具類APK，只要試圖索取短訊、無障礙及裝置管理員這三大權限，其目的早已不是協助管理檔案，而是企圖接管你的整部手機。</p><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 375 940" width="100%" "auto" font-family="-apple-system, BlinkMacSystemFont, 'PingFang HK', 'Noto Sans TC', 'Microsoft JhengHei', sans-serif">
+  <defs>
+    
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#EBF5FF"></stop>
+      <stop offset="100%" stop-color="#F7FBFF"></stop>
+    </linearGradient>
+    
+    <linearGradient id="headerGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0052B4"></stop>
+      <stop offset="100%" stop-color="#1976D2"></stop>
+    </linearGradient>
+    
+    <filter id="cardShadow" x="-4%" y="-4%" width="108%" "108%">
+      <fedropshadow dx="0" dy="2" stdDeviation="3" flood-color="#0A3A70" flood-opacity="0.07"></fedropshadow>
+    </filter>
+  </defs>
+
+  
+  <rect width="375" "940" fill="url(#bgGrad)"></rect>
+
+  
+  <rect x="10" y="10" width="355" "96" rx="12" fill="url(#headerGrad)" filter="url(#cardShadow)"></rect>
+  <rect x="22" y="20" width="160" "22" rx="11" fill="#FFFFFF" fill-opacity="0.22"></rect>
+  <text x="102" y="35" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="middle">Android 網絡安全警報</text>
+  <text x="22" y="64" font-size="21" font-weight="800" fill="#FFFFFF">偽裝「File Manager」木馬</text>
+  <text x="22" y="88" font-size="13.5" font-weight="500" fill="#D9ECFF">偷短訊驗證碼・遙控螢幕・3大權限要避開</text>
+
+  
+  <rect x="10" y="114" width="113" "86" rx="10" fill="#FFFFFF" filter="url(#cardShadow)"></rect>
+  <text x="66.5" y="135" font-size="12" font-weight="700" fill="#4E6A85" text-anchor="middle">惡意程式體積</text>
+  <text x="66.5" y="164" font-size="18.5" font-weight="900" fill="#0052B4" text-anchor="middle">94,863<tspan font-size="11.5" font-weight="700"> B</tspan></text>
+  <text x="66.5" y="186" font-size="11" fill="#2A4B6C" text-anchor="middle">CoreServices.apk</text>
+
+  <rect x="131" y="114" width="113" "86" rx="10" fill="#FFFFFF" filter="url(#cardShadow)"></rect>
+  <text x="187.5" y="135" font-size="12" font-weight="700" fill="#4E6A85" text-anchor="middle">回傳訊號頻率</text>
+  <text x="187.5" y="166" font-size="22" font-weight="900" fill="#0066CC" text-anchor="middle">20<tspan font-size="13" font-weight="700"> 秒</tspan></text>
+  <text x="187.5" y="186" font-size="11" fill="#2A4B6C" text-anchor="middle">斷線會自動重連</text>
+
+  <rect x="252" y="114" width="113" "86" rx="10" fill="#0052B4" filter="url(#cardShadow)"></rect>
+  <text x="308.5" y="135" font-size="12" font-weight="700" fill="#D6EBFF" text-anchor="middle">受影響系統</text>
+  <text x="308.5" y="165" font-size="18" font-weight="900" fill="#FFE066" text-anchor="middle">Android 7.0+</text>
+  <text x="308.5" y="186" font-size="11" fill="#D6EBFF" text-anchor="middle">未見上Play商店</text>
+
+  
+  <rect x="10" y="208" width="355" "256" rx="12" fill="#FFFFFF" filter="url(#cardShadow)"></rect>
+  <text x="22" y="234" font-size="16" font-weight="800" fill="#0F2942">工具類 App 索取 3 大權限要即停</text>
+  <text x="22" y="253" font-size="12" fill="#4E6A85">正常檔案管理 App 絕對無需以下任何一項權限</text>
+  <line x1="22" y1="263" x2="353" y2="263" stroke="#E6F0FA" stroke-width="1.5"></line>
+
+  <rect x="22" y="272" width="331" "58" rx="8" fill="#EBF5FF"></rect>
+  <text x="32" y="292" font-size="13.5" font-weight="800" fill="#0052B4">1. 讀取及傳送短訊權限（SMS）</text>
+  <text x="32" y="311" font-size="12" fill="#1C3D5E">會截取銀行／社交平台一次性驗證碼，甚至冒用號碼發訊</text>
+
+  <rect x="22" y="338" width="331" "58" rx="8" fill="#F2F8FE"></rect>
+  <text x="32" y="358" font-size="13.5" font-weight="800" fill="#0052B4">2. 無障礙服務權限（Accessibility）</text>
+  <text x="32" y="377" font-size="12" fill="#1C3D5E">濫用模擬觸控及滑動，直接代替用家遙控操作其他 App</text>
+
+  <rect x="22" y="404" width="331" "50" rx="8" fill="#EBF5FF"></rect>
+  <text x="32" y="424" font-size="13.5" font-weight="800" fill="#0052B4">3. 裝置管理員權限（Device Admin）</text>
+  <text x="32" y="443" font-size="12" fill="#1C3D5E">鎖定權限防止被刪除，開機自動運行並隱藏桌面圖示</text>
+
+  
+  <rect x="10" y="472" width="355" "148" rx="12" fill="#FFFFFF" filter="url(#cardShadow)"></rect>
+  <text x="22" y="498" font-size="15.5" font-weight="800" fill="#0F2942">⚠️ 暗中監視能力與「改名換圖示」陷阱</text>
+  <line x1="22" y1="508" x2="353" y2="508" stroke="#E6F0FA" stroke-width="1.5"></line>
+
+  <text x="22" y="532" font-size="13" font-weight="800" fill="#0052B4">● 全面窺探手機：<tspan font-weight="500" fill="#2A4B6C">隨時開前後鏡頭影相、即時串流</tspan></text>
+  <text x="34" y="550" font-size="12.5" fill="#2A4B6C">螢幕畫面及截圖，並列出與上傳手機內檔案</text>
+
+  <text x="22" y="576" font-size="13" font-weight="800" fill="#0F2942">● 唔好只睇 App 名：<tspan font-weight="500" fill="#2A4B6C">控制面板可隨意更改名稱及</tspan></text>
+  <text x="34" y="594" font-size="12.5" fill="#2A4B6C">圖示打包，變種隨時偽裝成相簿或系統清理工具</text>
+
+  
+  
+  <rect x="10" y="628" width="173" "206" rx="12" fill="#FFFFFF" filter="url(#cardShadow)"></rect>
+  <rect x="10" y="628" width="173" "36" rx="10" fill="#D6EBFF"></rect>
+  <rect x="10" y="652" width="173" "12" fill="#D6EBFF"></rect>
+  <text x="20" y="652" font-size="14" font-weight="800" fill="#004A99">🛡️ 日常自保 3 步</text>
+
+  <text x="20" y="683" font-size="12.5" font-weight="800" fill="#0052B4">1. 只從官方商店下載</text>
+  <text x="30" y="701" font-size="12" fill="#2A4B6C">保持開啟 Google Play</text>
+  <text x="30" y="717" font-size="12" fill="#2A4B6C">Protect 自動掃描程式</text>
+
+  <text x="20" y="742" font-size="12.5" font-weight="800" fill="#0F2942">2. 定期查完整 App 清單</text>
+  <text x="30" y="760" font-size="12" fill="#2A4B6C">隱藏圖示仍會在系統設</text>
+  <text x="30" y="776" font-size="12" fill="#2A4B6C">定清單現形，逐一剔除</text>
+
+  <text x="20" y="801" font-size="12.5" font-weight="800" fill="#0052B4">3. 改用驗證器／金鑰</text>
+  <text x="30" y="819" font-size="12" fill="#2A4B6C">減少依賴短訊收驗證碼</text>
+
+  
+  <rect x="192" y="628" width="173" "206" rx="12" fill="#FFFFFF" filter="url(#cardShadow)"></rect>
+  <rect x="192" y="628" width="173" "36" rx="10" fill="#0052B4"></rect>
+  <rect x="192" y="652" width="173" "12" fill="#0052B4"></rect>
+  <text x="202" y="652" font-size="14" font-weight="800" fill="#FFFFFF">🚨 懷疑中招應急</text>
+
+  <text x="202" y="683" font-size="12.5" font-weight="800" fill="#0052B4">1. 切忌原機改密碼！</text>
+  <text x="212" y="701" font-size="12" fill="#2A4B6C">螢幕可能正被實時監控，</text>
+  <text x="212" y="717" font-size="12" fill="#2A4B6C">立即轉用另一部機改密</text>
+
+  <text x="202" y="742" font-size="12.5" font-weight="800" fill="#0F2942">2. 取消管理員再刪除</text>
+  <text x="212" y="760" font-size="12" fill="#2A4B6C">於設定取消可疑 App</text>
+  <text x="212" y="776" font-size="12" fill="#2A4B6C">裝置管理員並解除安裝</text>
+
+  <text x="202" y="801" font-size="12.5" font-weight="800" fill="#0052B4">3. 無法刪除即還原</text>
+  <text x="212" y="819" font-size="12" fill="#2A4B6C">備份後考慮回復原廠設</text>
+
+  
+  <rect x="10" y="842" width="355" "50" rx="10" fill="#E3F0FC" stroke="#BFDDFB" stroke-width="1"></rect>
+  <text x="22" y="863" font-size="12.5" font-weight="800" fill="#004A99">📌 無須過度恐慌：暫未證實大規模感染或上 Play 商店</text>
+  <text x="22" y="881" font-size="11.5" fill="#2A4B6C">但日常切勿隨意安裝來歷不明 APK，並嚴守三大權限紅線。</text>
+
+  
+  <text x="14" y="918" font-size="9" fill="#5A7490">資料來源：網絡安全研究員 @Malwarehunterr 報告</text>
+  <text x="361" y="918" font-size="12.5" font-weight="700" fill="#0052B4" text-anchor="end">《香港01》製圖</text>
+</svg><p><b>資料來源：</b><a href="https://frameprivacy.com/blog/coreservices-android-fake-file-manager-rat-2026"><b>Frame Privacy</b></a><b>、</b><a href="https://gbhackers.com/coreservices-android-rat/amp/"><b>GBHackers</b></a><b>、</b><a href="https://support.google.com/googleplay/answer/2812853?hl=zh-HK"><b>Google Play Protect官方說明</b></a></p>
