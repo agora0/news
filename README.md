@@ -10,7 +10,7 @@ Read news on demand.
 
 | [![BBC](https://raw.githubusercontent.com/agorahub/news0/main/img/portfolio/bbc.png)](https://www.bbc.com/zhongwen/simp) | [![CNA](https://raw.githubusercontent.com/agorahub/news0/main/img/portfolio/cna.png)](https://www.cna.com.tw) | [![DW](https://raw.githubusercontent.com/agorahub/news0/main/img/portfolio/dw.png)](https://www.dw.com/zh) | [![RFI](https://raw.githubusercontent.com/agorahub/news0/main/img/portfolio/rfi.png)](https://rfi.fr/cn) |
 | -- | -- | -- | -- |
-| [![NYT](https://raw.githubusercontent.com/agorahub/news0/main/img/portfolio/nyt.png)](https://cn.nytimes.com/) | [![YNA](https://raw.githubusercontent.com/agorahub/news0/main/img/portfolio/yna.png)](https://cn.yna.co.kr) | [![HK01](https://raw.githubusercontent.com/agorahub/news0/main/img/portfolio/hk01.png)](https://www.hk01.com/) | [![KYODO](https://raw.githubusercontent.com/agorahub/news0/main/img/portfolio/kyodo.png)](https://china.kyodonews.net) |
+| [![NYT](https://raw.githubusercontent.com/agorahub/news0/main/img/portfolio/nyt.png)](https://cn.nytimes.com/) | [![YNA](https://raw.githubusercontent.com/agorahub/news0/main/img/portfolio/yna.png)](https://cn.yna.co.kr) | [![NOW](https://raw.githubusercontent.com/agorahub/news0/main/img/portfolio/now.png)](https://news.now.com/home) | [![KYODO](https://raw.githubusercontent.com/agorahub/news0/main/img/portfolio/kyodo.png)](https://china.kyodonews.net) |
 
 ## Test and Deploy
 
